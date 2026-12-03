@@ -1,7 +1,9 @@
 [package]
-name = "namebloom"
+name = "nloom"
 version = "0.1.0"
 edition = "2021"
+description = "A fast 60 FPS terminal app that blooms any name into an animated TrueColor flower"
+license = "MIT"
 
 [dependencies]
 crossterm = "0.28"
@@ -10,3 +12,4 @@ crossterm = "0.28"
 opt-level = 3
 lto = true
 codegen-units = 1
+strip = true
