@@ -33,7 +33,7 @@ A 60 FPS TrueColor terminal application written in Rust that blooms any name int
 ### Build & Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nloom.git
+git clone https://github.com/usegentoo/nloom
 cd nloom
 cargo build --release
 mkdir -p ~/.local/bin
